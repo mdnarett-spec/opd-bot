@@ -1,0 +1,13 @@
+{
+  "name": "opd-bot",
+  "version": "1.0.0",
+  "description": "OPD Patient Bot with Google Sheets",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "googleapis": "^131.0.0"
+  }
+}
